@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">Add New Recipe</h2>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form method="POST" class="card p-4">
+            <div class="mb-3">
+                <label for="name" class="form-label">Recipe Name</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+            </div>
+            <div class="mb-3">
+                <label for="cuisine" class="form-label">Cuisine</label>
+                <select class="form-control" id="cuisine" name="cuisine" required>
+                    <option value="">Select Cuisine</option>
+                    <option value="Italian">Italian</option>
+                    <option value="Mexican">Mexican</option>
+                    <option value="Indian">Indian</option>
+                    <option value="Chinese">Chinese</option>
+                    <option value="American">American</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <label for="ingredients" class="form-label">Ingredients (comma-separated)</label>
+                <textarea class="form-control" id="ingredients" name="ingredients" rows="3" required></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="instructions" class="form-label">Instructions</label>
+                <textarea class="form-control" id="instructions" name="instructions" rows="3" required></textarea>
+            </div>
+            <div class="mb-3">
+                <label for="prep_time" class="form-label">Prep Time (minutes)</label>
+                <input type="number" class="form-control" id="prep_time" name="prep_time" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Add Recipe</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

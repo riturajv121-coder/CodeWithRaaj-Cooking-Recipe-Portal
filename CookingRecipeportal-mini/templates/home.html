@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 class="text-center mb-4">{{ title or 'All Recipes' }}</h2>
+<div class="search-bar">
+    <input type="text" id="search" class="form-control" placeholder="Search by name or cuisine..." onkeyup="filterRecipes()">
+</div>
+<div class="recipe-grid" id="recipeGrid">
+    {% for recipe in recipes %}
+    <div class="card recipe-card" data-name="{{ recipe.name }}" data-cuisine="{{ recipe.cuisine }}">
+        <img src="https://picsum.photos/300/200?random={{ recipe.id }}" class="card-img-top" alt="Recipe Image">
+        <div class="card-body">
+            <h5 class="card-title">{{ recipe.name }}</h5>
+            <p class="card-text"><strong>Cuisine:</strong> {{ recipe.cuisine }}</p>
+            <p class="card-text"><strong>Prep Time:</strong> {{ recipe.prep_time }} mins</p>
+            <a href="/recipe/{{ recipe.id }}" class="btn btn-primary">View Recipe</a>
+            {% if session.username and recipe.user_id == session.user_id %}
+            <a href="/delete_recipe/{{ recipe.id }}" class="btn btn-danger ms-2" onclick="return confirm('Delete this recipe?')">Delete</a>
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+<script>
+function filterRecipes() {
+    const query = document.getElementById('search').value.toLowerCase();
+    const cards = document.querySelectorAll('.recipe-card');
+    cards.forEach(card => {
+        const name = card.dataset.name.toLowerCase();
+        const cuisine = card.dataset.cuisine.toLowerCase();
+        card.style.display = name.includes(query) || cuisine.includes(query) ? '' : 'none';
+    });
+}
+</script>
+{% endblock %}

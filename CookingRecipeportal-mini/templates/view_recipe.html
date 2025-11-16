@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+{% if recipe %}
+<div class="card">
+    <img src="https://picsum.photos/800/400?random={{ recipe.id }}" class="card-img-top" alt="Recipe Image">
+    <div class="card-body">
+        <h2>{{ recipe.name }}</h2>
+        <p><strong>Cuisine:</strong> {{ recipe.cuisine }}</p>
+        <p><strong>Ingredients:</strong> {{ recipe.ingredients }}</p>
+        <p><strong>Instructions:</strong> {{ recipe.instructions }}</p>
+        <p><strong>Prep Time:</strong> {{ recipe.prep_time }} minutes</p>
+        <a href="/" class="btn btn-secondary">Back to Home</a>
+    </div>
+</div>
+{% else %}
+<p class="text-center">Recipe not found.</p>
+{% endif %}
+{% endblock %}

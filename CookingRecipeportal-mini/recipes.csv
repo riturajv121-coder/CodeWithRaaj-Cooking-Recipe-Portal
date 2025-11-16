@@ -1,0 +1,104 @@
+id,name,cuisine,ingredients,instructions,prep_time
+1,Recipe 1,Italian,"Cheese, Bread, Vegetables",Stir fry and serve.,12
+2,Recipe 2,Indian,"Vegetables, Spices, Pasta",Mix ingredients and bake.,29
+3,Recipe 3,Chinese,"Bread, Chicken, Tomatoes",Cook on stove for 20 mins.,41
+4,Recipe 4,American,"Bread, Spices, Chicken",Stir fry and serve.,15
+5,Recipe 5,Mexican,"Cheese, Rice, Spices",Cook on stove for 20 mins.,11
+6,Recipe 6,American,"Rice, Pasta, Spices",Mix ingredients and bake.,23
+7,Recipe 7,Chinese,"Pasta, Tomatoes, Vegetables",Stir fry and serve.,32
+8,Recipe 8,American,"Chicken, Cheese, Vegetables",Mix ingredients and bake.,36
+9,Recipe 9,American,"Pasta, Chicken, Spices",Mix ingredients and bake.,25
+10,Recipe 10,Italian,"Chicken, Tomatoes, Cheese",Mix ingredients and bake.,10
+11,Recipe 11,Chinese,"Spices, Chicken, Tomatoes",Stir fry and serve.,33
+12,Recipe 12,Mexican,"Vegetables, Tomatoes, Chicken",Cook on stove for 20 mins.,48
+13,Recipe 13,Chinese,"Vegetables, Tomatoes, Bread",Mix ingredients and bake.,41
+14,Recipe 14,Italian,"Pasta, Chicken, Vegetables",Stir fry and serve.,38
+15,Recipe 15,Chinese,"Tomatoes, Rice, Vegetables",Cook on stove for 20 mins.,40
+16,Recipe 16,Mexican,"Pasta, Spices, Tomatoes",Cook on stove for 20 mins.,15
+17,Recipe 17,Italian,"Spices, Bread, Vegetables",Stir fry and serve.,51
+18,Recipe 18,American,"Rice, Bread, Spices",Cook on stove for 20 mins.,17
+19,Recipe 19,Mexican,"Spices, Cheese, Chicken",Stir fry and serve.,34
+20,Recipe 20,Indian,"Chicken, Pasta, Rice",Cook on stove for 20 mins.,30
+21,Recipe 21,Chinese,"Vegetables, Tomatoes, Bread",Stir fry and serve.,55
+22,Recipe 22,Indian,"Rice, Spices, Chicken",Cook on stove for 20 mins.,31
+23,Recipe 23,Indian,"Vegetables, Cheese, Rice",Cook on stove for 20 mins.,44
+24,Recipe 24,Indian,"Spices, Cheese, Chicken",Cook on stove for 20 mins.,48
+25,Recipe 25,Indian,"Chicken, Pasta, Rice",Cook on stove for 20 mins.,34
+26,Recipe 26,American,"Vegetables, Tomatoes, Cheese",Cook on stove for 20 mins.,21
+27,Recipe 27,American,"Rice, Chicken, Cheese",Mix ingredients and bake.,15
+28,Recipe 28,Indian,"Bread, Tomatoes, Spices",Cook on stove for 20 mins.,19
+29,Recipe 29,American,"Vegetables, Tomatoes, Cheese",Cook on stove for 20 mins.,56
+30,Recipe 30,Italian,"Pasta, Tomatoes, Chicken",Cook on stove for 20 mins.,27
+31,Recipe 31,Italian,"Tomatoes, Pasta, Bread",Stir fry and serve.,36
+32,Recipe 32,Mexican,"Chicken, Vegetables, Tomatoes",Mix ingredients and bake.,53
+33,Recipe 33,Indian,"Tomatoes, Chicken, Vegetables",Stir fry and serve.,25
+34,Recipe 34,Italian,"Rice, Spices, Cheese",Cook on stove for 20 mins.,45
+35,Recipe 35,Italian,"Pasta, Tomatoes, Rice",Cook on stove for 20 mins.,50
+36,Recipe 36,Italian,"Chicken, Pasta, Vegetables",Stir fry and serve.,16
+37,Recipe 37,American,"Cheese, Spices, Chicken",Cook on stove for 20 mins.,59
+38,Recipe 38,Indian,"Spices, Cheese, Chicken",Mix ingredients and bake.,16
+39,Recipe 39,Italian,"Pasta, Cheese, Rice",Stir fry and serve.,20
+40,Recipe 40,Chinese,"Chicken, Rice, Pasta",Mix ingredients and bake.,15
+41,Recipe 41,American,"Cheese, Vegetables, Bread",Mix ingredients and bake.,37
+42,Recipe 42,Mexican,"Pasta, Bread, Vegetables",Stir fry and serve.,39
+43,Recipe 43,Chinese,"Bread, Chicken, Rice",Stir fry and serve.,44
+44,Recipe 44,Italian,"Cheese, Pasta, Chicken",Cook on stove for 20 mins.,20
+45,Recipe 45,American,"Cheese, Vegetables, Spices",Cook on stove for 20 mins.,59
+46,Recipe 46,Chinese,"Bread, Tomatoes, Chicken",Cook on stove for 20 mins.,17
+47,Recipe 47,Chinese,"Spices, Cheese, Vegetables",Stir fry and serve.,21
+48,Recipe 48,American,"Rice, Tomatoes, Pasta",Stir fry and serve.,56
+49,Recipe 49,Mexican,"Bread, Vegetables, Chicken",Mix ingredients and bake.,42
+50,Recipe 50,Chinese,"Cheese, Spices, Chicken",Stir fry and serve.,19
+51,Recipe 51,Italian,"Spices, Cheese, Vegetables",Mix ingredients and bake.,51
+52,Recipe 52,Indian,"Spices, Tomatoes, Rice",Stir fry and serve.,46
+53,Recipe 53,American,"Bread, Pasta, Spices",Stir fry and serve.,39
+54,Recipe 54,American,"Spices, Cheese, Bread",Stir fry and serve.,19
+55,Recipe 55,American,"Bread, Cheese, Rice",Cook on stove for 20 mins.,47
+56,Recipe 56,Italian,"Tomatoes, Rice, Spices",Mix ingredients and bake.,25
+57,Recipe 57,Italian,"Pasta, Spices, Tomatoes",Cook on stove for 20 mins.,48
+58,Recipe 58,Italian,"Cheese, Tomatoes, Chicken",Cook on stove for 20 mins.,26
+59,Recipe 59,American,"Vegetables, Bread, Rice",Mix ingredients and bake.,43
+60,Recipe 60,Italian,"Cheese, Rice, Pasta",Stir fry and serve.,11
+61,Recipe 61,Mexican,"Bread, Vegetables, Cheese",Mix ingredients and bake.,27
+62,Recipe 62,Mexican,"Pasta, Tomatoes, Cheese",Mix ingredients and bake.,16
+63,Recipe 63,Chinese,"Tomatoes, Cheese, Chicken",Cook on stove for 20 mins.,49
+64,Recipe 64,Indian,"Vegetables, Cheese, Spices",Stir fry and serve.,49
+65,Recipe 65,Mexican,"Rice, Spices, Cheese",Cook on stove for 20 mins.,33
+66,Recipe 66,Italian,"Spices, Cheese, Bread",Mix ingredients and bake.,41
+67,Recipe 67,American,"Chicken, Vegetables, Bread",Stir fry and serve.,42
+68,Recipe 68,Chinese,"Vegetables, Bread, Spices",Mix ingredients and bake.,56
+69,Recipe 69,Italian,"Spices, Cheese, Vegetables",Stir fry and serve.,47
+70,Recipe 70,American,"Spices, Bread, Pasta",Mix ingredients and bake.,43
+71,Recipe 71,Italian,"Bread, Chicken, Cheese",Stir fry and serve.,34
+72,Recipe 72,Italian,"Rice, Chicken, Tomatoes",Mix ingredients and bake.,33
+73,Recipe 73,American,"Cheese, Bread, Rice",Stir fry and serve.,54
+74,Recipe 74,Chinese,"Vegetables, Pasta, Cheese",Cook on stove for 20 mins.,58
+75,Recipe 75,Indian,"Chicken, Cheese, Vegetables",Mix ingredients and bake.,45
+76,Recipe 76,Italian,"Bread, Rice, Chicken",Stir fry and serve.,38
+77,Recipe 77,Italian,"Bread, Cheese, Vegetables",Stir fry and serve.,48
+78,Recipe 78,Italian,"Chicken, Vegetables, Pasta",Cook on stove for 20 mins.,45
+79,Recipe 79,Italian,"Cheese, Spices, Bread",Mix ingredients and bake.,16
+80,Recipe 80,Mexican,"Chicken, Spices, Rice",Mix ingredients and bake.,34
+81,Recipe 81,Italian,"Bread, Pasta, Cheese",Mix ingredients and bake.,24
+82,Recipe 82,Chinese,"Cheese, Tomatoes, Vegetables",Mix ingredients and bake.,53
+83,Recipe 83,Mexican,"Pasta, Tomatoes, Cheese",Stir fry and serve.,35
+84,Recipe 84,Chinese,"Bread, Spices, Vegetables",Cook on stove for 20 mins.,12
+85,Recipe 85,American,"Pasta, Bread, Rice",Stir fry and serve.,33
+86,Recipe 86,American,"Cheese, Vegetables, Tomatoes",Mix ingredients and bake.,26
+87,Recipe 87,Indian,"Bread, Spices, Chicken",Stir fry and serve.,47
+88,Recipe 88,Italian,"Vegetables, Chicken, Cheese",Cook on stove for 20 mins.,50
+89,Recipe 89,Mexican,"Pasta, Vegetables, Chicken",Cook on stove for 20 mins.,37
+90,Recipe 90,Italian,"Bread, Tomatoes, Chicken",Cook on stove for 20 mins.,41
+91,Recipe 91,American,"Vegetables, Spices, Cheese",Mix ingredients and bake.,53
+92,Recipe 92,American,"Rice, Pasta, Bread",Stir fry and serve.,14
+93,Recipe 93,Mexican,"Bread, Pasta, Spices",Stir fry and serve.,30
+94,Recipe 94,Chinese,"Cheese, Pasta, Tomatoes",Stir fry and serve.,42
+95,Recipe 95,Indian,"Bread, Vegetables, Pasta",Stir fry and serve.,14
+96,Recipe 96,Italian,"Tomatoes, Chicken, Pasta",Mix ingredients and bake.,20
+97,Recipe 97,Indian,"Pasta, Bread, Tomatoes",Cook on stove for 20 mins.,32
+98,Recipe 98,Mexican,"Vegetables, Tomatoes, Pasta",Mix ingredients and bake.,40
+99,Recipe 99,Italian,"Tomatoes, Pasta, Bread",Cook on stove for 20 mins.,56
+100,Recipe 100,American,"Pasta, Tomatoes, Spices",Mix ingredients and bake.,51
+101,maggie,Indian,"maggie,masala,water","step 1 put maggie in pan
+step 2 cook",2
+102,maggie,Indian,"maggie,masala,water",step 1 put maggie in masala,2
